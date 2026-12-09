@@ -29,4 +29,33 @@
 - Link - `<a href="link">`
 - Image - `<img src="filepath/url">`
 - Video - `<video src="filepath/url">`
-- Iframe -  `<iframe src="url">`
+- Iframe - `<iframe src="url">`
+
+### Table
+
+- `<table>`
+- `<tr>`
+- `<td>`
+- `<th>`
+- `<thead>, <tbody>, <tfoot>`
+
+### Form
+
+- `<input id="value">` : type=text, number, tel, email, password, date, time, datetime-local, range, radio, checkbox, submit, color, search, file
+- `<label for="value">`
+- `<form>`
+- `<select>`
+- `<option>`
+
+## HTML Semantics
+
+- All HTML elements must be in lowercase
+- HTML file names must be in kebab case. `hello-world.html`
+- Images must have `alt` attribute
+- Buttons must have `title` attribute
+- Always format your code
+- Each HTML file must have an `<h1>` tag.
+
+==============
+
+CSS
