@@ -56,6 +56,60 @@
 - Always format your code
 - Each HTML file must have an `<h1>` tag.
 
-==============
+## CSS - Cascading style sheet
 
-CSS
+- It is a style sheet for styling web pages, like colors, typography, spacing, position etc.
+
+### Syntax
+
+```
+<selector> {
+    property: value;
+    ....
+}
+
+// element name - lowest priority
+h1 {
+    ...
+}
+
+p {
+    ...
+}
+
+// class - lower than id, higher than element
+
+.class-name {
+...
+}
+
+// id - highest priority
+
+#id-name {
+    ...
+}
+
+```
+
+### CSS Properties
+1. color, background-color
+2. text
+3. font
+4. box-model
+5. display
+6. position
+
+=================
+- list
+- pseudo-class
+- table
+- form
+- unit
+- flex
+- transform
+- animation
+- icon
+- grid
+- background image
+- variables
+- responsive design

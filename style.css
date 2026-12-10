@@ -1,0 +1,99 @@
+/* element name */
+h1 {
+  color: red;
+}
+
+h1 {
+  color: green;
+}
+
+/* class name */
+
+.title {
+  color: blue;
+}
+
+/* id name */
+
+#heading {
+  color: orange;
+}
+
+/* Properties */
+/* Color and background */
+p {
+  color: rgb(19, 147, 154); /* RGB -> 0-255 */
+  color: #0048ff; /* HEX -> 0 - 9, A,B,C,D,E,F */
+  background-color: #b6e8f6;
+}
+
+/* text properties */
+h1 {
+  text-align: center; /* left, right, center, justify */
+  text-decoration: underline wavy; /* underline, overline, line-through, wavy, dashed, dotted, solid */
+  text-transform: capitalize; /* uppercase, lowercase, capitalize */
+  word-spacing: 20px;
+  letter-spacing: 5px;
+  text-shadow: -5px -5px 10px dodgerblue; /* horizontal vertical spread color */
+}
+
+p {
+  text-align: justify;
+  line-height: 1.5;
+}
+
+/* font properties */
+h1 {
+  font-family: sans-serif;
+  font-weight: 500;
+  font-style: italic;
+  font-size: 40px;
+}
+
+/* box model properties */
+.box {
+  background-color: rgb(255, 249, 249);
+  height: 200px;
+  width: 300px;
+  margin: 40px;
+  margin-left: 50px;
+  margin-top: 20px;
+  border: 20px solid black; /* size type color */
+  border-left: 5px solid black;
+  padding: 20px;
+}
+
+/* display properties */
+h1 {
+  display: block; /* block, inline, none, grid, flex */
+  background-color: #b6e8f6;
+}
+
+/* position properties */
+.box {
+  position: relative; /* static, fixed, sticky, absolute, relative */
+  top: 10px;
+  left: 0;
+  z-index: 10;
+}
+
+.card {
+  position: relative;
+  background-color: red;
+  height: 300px;
+  width: 200px;
+  box-shadow: 2px 4px 20px black;
+  border-radius: 10px;
+}
+
+.card-item {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  background-color: beige;
+  height: 100px;
+  width: 100px;
+  z-index: 9;
+  opacity: 0.8;
+  border-radius: 50%;
+}
