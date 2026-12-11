@@ -97,3 +97,92 @@ h1 {
   opacity: 0.8;
   border-radius: 50%;
 }
+
+ul {
+  list-style: circle;
+}
+
+ol {
+  list-style-type: lower-alpha;
+}
+
+.link {
+  text-decoration: none;
+}
+
+.link:hover {
+  color: red;
+  font-size: 20px;
+}
+
+button:hover {
+  background-color: #0048ff;
+}
+
+button:active {
+  background-color: chocolate;
+}
+
+input:hover {
+  background-color: red;
+}
+
+input:focus {
+  background-color: blue;
+}
+
+input:disabled {
+  background-color: gray;
+}
+
+input:required {
+  border: 1px solid red;
+}
+
+ul li:first-child {
+  color: green;
+}
+
+ul li:last-child {
+  color: yellowgreen;
+}
+
+ul li:nth-child(2) {
+  color: rgb(241, 140, 7);
+}
+
+ol li:nth-child(2n) {
+  color: darkmagenta;
+}
+
+ol li:nth-child(2n - 1) {
+  color: teal;
+}
+
+:root {
+  font-size: 24px;
+}
+
+/* .section {
+  font-size: 8px;
+} */
+
+/* Units: px (pixel), em(relative to parent), rem(relative to root), 
+vh (viewing height), vw(viewing width), in (inch), cm (centimeter), %
+ */
+h3 {
+  /* font-size: 32px; */
+  font-size: 1.5rem;
+  font-size: 1.5em;
+}
+
+/* 
+rem/em: font-size, margin, padding, gap
+px: border, border-radius, top, left, bottom, right, shadow
+*/
+
+.container {
+  height: 100vh;
+  width: 50%;
+  background-color: cornflowerblue;
+}

@@ -98,18 +98,19 @@ p {
 4. box-model
 5. display
 6. position
+7. list
+8. pseudo-class
+9. table
+10. unit
+11. flex
+12. icon
 
 =================
-- list
-- pseudo-class
-- table
+
+- variables
+- background image
 - form
-- unit
-- flex
+- grid
 - transform
 - animation
-- icon
-- grid
-- background image
-- variables
 - responsive design

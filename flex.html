@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+
+    <style>
+      .box {
+        height: 100px;
+        min-width: 100px;
+        background-color: bisque;
+        border: 1px solid black;
+      }
+
+      .container {
+        border: 1px solid green;
+        background-color: rgb(199, 255, 199);
+        height: 100%;
+
+        display: flex;
+        gap: 10px;
+        flex-direction: row;
+        align-items: center; /* cross-axis, options: start, center, end */
+        justify-content: center; /* main-axis, options: start, center, end,
+        space-between, space-around, space-evenly  */
+        flex-wrap: wrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box">
+        <i class="fa fa-home"></i>
+        <i class="far fa-star"></i>
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-youtube"></i>
+      </div>
+      <div class="box">Box2 </div>
+      <div class="box">Box3</div>
+      <div class="box">Box4</div>
+      <div class="box">Box5</div>
+      <!--   <div class="box">Box6</div>
+      <div class="box">Box7</div>
+      <div class="box">Box8</div> -->
+    </div>
+  </body>
+</html>
