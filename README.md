@@ -113,4 +113,11 @@ p {
 18. animation
 19. responsive design: mobile first design
 
-=================
+# Tailwind
+
+- Utility-first CSS framework
+- Instead of writing CSS selectors, we use pre-defined utility classes directly in HTML
+- Highly customizable
+- Responsive design ready
+- Works with dark mode
+- JIT (Just in time) compiler for faster builds
