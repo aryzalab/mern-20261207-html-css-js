@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ElectroniX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#4f46e5",
+              secondary: "#7c3aed",
+              accent: "#f59e0b",
+            },
+            fontFamily: {
+              sans: ["Poppins", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="light">
+    <header
+      class="sticky top-0 z-50 py-3 bg-white/30 backdrop-blur dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700"
+    >
+      <div class="container mx-auto px-4">
+        <div
+          class="md:grid justify-items-center grid-cols-[auto_1fr_1fr_auto] gap-8"
+        >
+          <!-- Logo -->
+          <div class="flex w-full items-center justify-between">
+            <a
+              href="#"
+              class="flex items-center gap-2 text-xl font-bold text-slate-900 dark:text-white"
+            >
+              <span
+                class="bg-gradient-to-br from-primary to-fuchsia-500 text-white px-1.5 py-1 text-sm rounded-lg shadow-lg shadow-primary/60"
+                ><i class="fa fa-mobile"></i
+              ></span>
+              ElectroniX
+            </a>
+
+            <div class="flex md:hidden items-center gap-4 dark:text-white">
+              <button>
+                <i class="fa fa-shopping-cart"></i>
+              </button>
+
+              <button>
+                <i class="fa fa-sun"></i>
+              </button>
+
+              <button
+                class="flex items-center bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900 px-4 py-1.5 rounded-full text-xs font-medium hover:bg-primary dark:hover:bg-primary dark:hover:text-white transition gap-1 group"
+              >
+                SignIn
+                <i
+                  class="fa fa-sign-in group-hover:translate-x-1 transition"
+                ></i>
+              </button>
+            </div>
+          </div>
+
+          <nav
+            class="hidden md:flex gap-8 font-medium items-center text-sm dark:text-white"
+          >
+            <a href="#categories" class="hover:text-primary transition"
+              >Categories</a
+            >
+            <a href="#featured" class="hover:text-primary transition"
+              >Featured</a
+            >
+            <a href="#reviews" class="hover:text-primary transition">Reviews</a>
+            <a href="#contact" class="hover:text-primary transition">Contact</a>
+          </nav>
+
+          <div class="relative w-full my-3 md:my-0">
+            <input
+              type="search"
+              placeholder="Search phones, laptops, accessories ..."
+              class="text-sm w-full border border-slate-200 bg-slate-50 rounded-full pl-10 py-2 pr-4 outline-none dark:bg-slate-900 dark:border-slate-800 dark:text-white"
+            />
+
+            <i
+              class="fa fa-search absolute top-3 left-3 text-slate-400 dark:text-slate-600"
+            ></i>
+          </div>
+
+          <div class="hidden md:flex items-center gap-4 dark:text-white">
+            <button>
+              <i class="fa fa-shopping-cart"></i>
+            </button>
+
+            <button>
+              <i class="fa fa-sun"></i>
+            </button>
+
+            <button
+              class="flex items-center bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900 px-4 py-1.5 rounded-full text-xs font-medium hover:bg-primary dark:hover:bg-primary dark:hover:text-white transition gap-1 group"
+            >
+              SignIn
+              <i class="fa fa-sign-in group-hover:translate-x-1 transition"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="min-h-screen">
+      <section id="hero" class="py-16 md:py-24 dark:bg-slate-900">
+        <div class="container mx-auto px-4">
+          <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <h1 class="text-4xl md:text-6xl font-bold dark:text-white">
+                Find your best
+                <span
+                  class="bg-gradient-to-r from-primary to-fuchsia-500 dark:from-indigo-500 dark:to-fuchsia-400 bg-clip-text text-transparent block"
+                  >Tech in ElectroniX</span
+                >
+              </h1>
+
+              <p class="mt-6 text-slate-700 dark:text-slate-400">
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                Officiis, necessitatibus fuga magni soluta quisquam sunt animi
+                eligendi perferendis. Unde, ipsum aperiam laborum distinctio
+                expedita aliquam commodi id recusandae. Quidem, neque.
+              </p>
+
+              <div class="flex items-center gap-4 mt-6">
+                <a
+                  href="#shop"
+                  class="flex items-center gap-2 bg-secondary text-white px-8 py-2.5 rounded-full text-sm"
+                  >Shop Now
+                  <i class="fa fa-shopping-cart"></i>
+                </a>
+                <a
+                  href="#deals"
+                  class="flex items-center gap-2 bg-white dark:bg-slate-900 text-slate-800 hover:border-slate-400 dark:text-white border border-slate-300 px-8 py-2.5 text-sm rounded-full"
+                  >View today's deal
+                </a>
+              </div>
+            </div>
+            <div class="relative flex items-center justify-center">
+              <div
+                class="absolute left-0 md:left-1/4 top-1/2 -traslate-x-1/2 -translate-y-1/2 h-96 w-96 bg-gradient-to-br from-primary to-secondary opacity-30 blur-2xl"
+              ></div>
+              <div
+                class="h-96 w-96 bg-transparent border rounded-full border-dashed border-slate-300 dark:border-slate-700"
+              >
+                <img
+                  src="assets/images/iphone.png"
+                  alt=""
+                  class="h-96 w-auto scale-110"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="min-h-screen"></section>
+      <section></section>
+      <section></section>
+      <section></section>
+      <section></section>
+    </main>
+    <footer></footer>
+  </body>
+</html>
