@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -34,6 +34,20 @@
         },
       };
     </script>
+    <style type="text/tailwindcss">
+      .animate-marquee {
+        animation: marquee 30s linear infinite;
+      }
+
+      @keyframes marquee {
+        from {
+          transform: translateX(0);
+        }
+        to {
+          transform: translateX(-50%);
+        }
+      }
+    </style>
   </head>
   <body class="light">
     <header
@@ -171,11 +185,267 @@
           </div>
         </div>
       </section>
+      <section
+        id="partners"
+        class="py-8 md:py-12 dark:bg-slate-900 bg-slate-50 border-y border-slate-200 dark:border-slate-800"
+      >
+        <h3
+          class="text-center uppercase text-slate-500 font-semibold mb-6 text-xs"
+        >
+          Our trusted partners
+        </h3>
+        <div class="overflow-hidden relative">
+          <div
+            class="z-10 absolute top-0 left-0 h-full w-10 bg-gradient-to-r from-slate-50 to-slate-50/20 dark:from-slate-900 dark:to-slate-900/20"
+          ></div>
+          <div
+            class="z-10 absolute top-0 right-0 h-full w-10 bg-gradient-to-r from-slate-50/20 to-slate-50 dark:from-slate-900/20 dark:to-slate-900"
+          ></div>
+          <div
+            class="animate-marquee w-max flex items-center gap-16 text-2xl font-black uppercase text-slate-400 tracking-tight dark:text-slate-600"
+          >
+            <span class="hover:text-slate-900 dark:hover:text-white transition">
+              Google
+            </span>
+            <span class="hover:text-slate-900 dark:hover:text-white transition">
+              Apple
+            </span>
+            <span class="hover:text-slate-900 dark:hover:text-white transition">
+              Samsung
+            </span>
+            <span class="hover:text-slate-900 dark:hover:text-white transition">
+              Lenovo
+            </span>
+            <span class="hover:text-slate-900 dark:hover:text-white transition">
+              Dell
+            </span>
+            <span class="hover:text-slate-900 dark:hover:text-white transition">
+              GigaByte
+            </span>
+            <span class="hover:text-slate-900 dark:hover:text-white transition">
+              ASUS
+            </span>
+
+            <!-- For continuity -->
+            <span class="hover:text-slate-900 dark:hover:text-white transition">
+              Google
+            </span>
+            <span class="hover:text-slate-900 dark:hover:text-white transition">
+              Apple
+            </span>
+            <span class="hover:text-slate-900 dark:hover:text-white transition">
+              Samsung
+            </span>
+            <span class="hover:text-slate-900 dark:hover:text-white transition">
+              Lenovo
+            </span>
+            <span class="hover:text-slate-900 dark:hover:text-white transition">
+              Dell
+            </span>
+            <span class="hover:text-slate-900 dark:hover:text-white transition">
+              GigaByte
+            </span>
+            <span class="hover:text-slate-900 dark:hover:text-white transition">
+              ASUS
+            </span>
+          </div>
+        </div>
+      </section>
+      <section id="benefits" class="py-16 md:py-24 dark:bg-slate-800">
+        <div class="container mx-auto px-4">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div
+              class="border border-slate-200 p-6 rounded-3xl bg-white dark:bg-slate-900 dark:border-slate-700 hover:shadow-xl dark:shadow-primary/20 transition hover:-translate-y-1"
+            >
+              <span
+                class="grid place-items-center h-12 w-12 rounded-2xl bg-primary/20 text-primary dark:bg-indigo-500/15 dark:text-indigo-400"
+              >
+                <i class="fa fa-truck"></i>
+              </span>
+              <h3 class="mt-6 text-lg font-bold text-slate-900 dark:text-white">
+                Free Delivery
+              </h3>
+              <p class="text-slate-500 dark:text-slate-600 text-sm mt-2">
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                Voluptas, dolorum ad? Aut assumenda mollitia dicta quisquam
+                tempore minima ipsa vitae.
+              </p>
+            </div>
+
+            <div
+              class="border border-slate-200 p-6 rounded-3xl bg-white dark:bg-slate-900 dark:border-slate-700 hover:shadow-xl dark:shadow-primary/20 transition hover:-translate-y-1"
+            >
+              <span
+                class="grid place-items-center h-12 w-12 rounded-2xl bg-green-500/20 text-green-500 dark:bg-green-500/15 dark:text-green-400"
+              >
+                <i class="fa fa-shield-alt"></i>
+              </span>
+              <h3 class="mt-6 text-lg font-bold text-slate-900 dark:text-white">
+                1-year Warranty
+              </h3>
+              <p class="text-slate-500 dark:text-slate-600 text-sm mt-2">
+                dolor sit amet consectetur adipisicing elit. Voluptas, dolorum
+                ad? Aut assumenda mollitia dicta quisquam tempore minima ipsa
+                vitae.
+              </p>
+            </div>
+
+            <div
+              class="border border-slate-200 p-6 rounded-3xl bg-white dark:bg-slate-900 dark:border-slate-700 hover:shadow-xl dark:shadow-primary/20 transition hover:-translate-y-1"
+            >
+              <span
+                class="grid place-items-center h-12 w-12 rounded-2xl bg-orange-500/20 text-orange-500 dark:bg-orange-500/15 dark:text-orange-400"
+              >
+                <i class="fa fa-recycle"></i>
+              </span>
+              <h3 class="mt-6 text-lg font-bold text-slate-900 dark:text-white">
+                28 days easy return
+              </h3>
+              <p class="text-slate-500 dark:text-slate-600 text-sm mt-2">
+                dolorum ad? Aut assumenda mollitia dicta quisquam tempore minima
+                ipsa vitae.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        id="categories"
+        class="py-16 md:py-24 bg-slate-50 dark:bg-slate-900"
+      >
+        <div class="container mx-auto px-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <span
+                class="text-sm font-semibold uppercase tracking-widest text-primary dark:text-indigo-400"
+                >Shop by category</span
+              >
+              <h2
+                class="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white md:text-4xl"
+              >
+                Find products of your requirement
+              </h2>
+            </div>
+            <a
+              href="#"
+              class="inline-flex whitespace-nowrap items-center gap-2 text-slate-900 dark:text-white hover:text-primary"
+              >All Categories
+              <i class="fa fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="py-12 grid gap-8 grid-cols-2 md:grid-cols-4">
+            <div
+              class="overflow-hidden relative min-h-80 h-full md:row-span-2 col-span-2 rounded-3xl bg-gradient-to-br from-primary to-violet-700 p-8 text-white"
+            >
+              <span
+                class="bg-white/20 px-3 py-1 rounded-full text-xs font-semibold backdrop-blur"
+                >500+ products</span
+              >
+              <h3 class="mt-4 text-3xl font-bold md:text-4xl">Smartphones</h3>
+              <p class="mt-2 text-sm text-indigo-100">
+                Flagships, foldables & mid-range
+              </p>
+
+              <button
+                class="group px-8 py-2.5 bg-white rounded-full text-sm mt-6 font-medium text-primary"
+              >
+                Explore
+
+                <i
+                  class="fa fa-arrow-right group-hover:translate-x-1 transition"
+                ></i>
+              </button>
+
+              <div
+                class="w-64 h-64 bg-indigo-300/20 rounded-full absolute -top-16 -right-16"
+              ></div>
+              <div
+                class="absolute -bottom-10 right-32 md:right-44 -rotate-6 scale-125 h-52 w-24 rounded-3xl border-4 border-slate-900 bg-gradient-to-b from-blue-300 to-primary"
+              ></div>
+              <div
+                class="absolute -bottom-10 right-5 md:right-16 rotate-6 h-52 w-24 rounded-3xl border-4 border-slate-900 bg-gradient-to-b from-fuchsia-300 to-primary"
+              ></div>
+            </div>
+
+            <div
+              class="overflow-hidden relative min-h-80 h-full col-span-2 rounded-3xl bg-gradient-to-br from-slate-200 to-white p-8"
+            >
+              <span
+                class="bg-white/20 px-3 py-1 rounded-full text-xs font-semibold backdrop-blur"
+                >256+ products</span
+              >
+              <h3 class="mt-4 text-3xl font-bold md:text-4xl">Laptops</h3>
+              <p class="mt-2 text-sm text-primary">
+                Gaming, Notebook & Thinkpad
+              </p>
+
+              <button
+                class="group px-8 py-2.5 bg-white rounded-full text-sm mt-6 font-medium text-primary"
+              >
+                Explore
+
+                <i
+                  class="fa fa-arrow-right group-hover:translate-x-1 transition"
+                ></i>
+              </button>
+
+              <div
+                class="absolute bottom-0 right-5 md:right-10 w-64 h-36 rounded-t-2xl border-4 border-b-8 border-b-slate-400 border-slate-900 bg-gradient-to-b from-blue-300 to-primary"
+              ></div>
+            </div>
+
+            <div
+              class="overflow-hidden relative min-h-80 h-full rounded-3xl bg-yellow-400 p-6"
+            >
+              <span
+                class="bg-white/20 px-3 py-1 rounded-full text-xs font-semibold backdrop-blur"
+                >180+ products</span
+              >
+              <h3 class="mt-4 text-2xl font-medium md:text-3xl">Tablets</h3>
+              <button
+                class="group px-8 py-2.5 bg-white rounded-full text-sm mt-2 font-medium text-primary"
+              >
+                Explore
+
+                <i
+                  class="fa fa-arrow-right group-hover:translate-x-1 transition"
+                ></i>
+              </button>
+
+              <div
+                class="absolute -bottom-12 -right-8 md:-right-16 rotate-6 h-52 w-52 rounded-xl border-4 border-slate-900 bg-gradient-to-b from-yellow-300 to-orange-600"
+              ></div>
+            </div>
+
+            <div
+              class="overflow-hidden relative min-h-80 h-full rounded-2xl bg-green-300 p-8"
+            >
+              <span
+                class="bg-white/20 px-3 py-1 rounded-full text-xs font-semibold backdrop-blur"
+                >320+ products</span
+              >
+              <h3 class="mt-4 text-2xl font-medium md:text-3xl">Accessories</h3>
+
+              <button
+                class="group px-8 py-2.5 bg-white rounded-full text-sm mt-2 font-medium text-primary"
+              >
+                Explore
+
+                <i
+                  class="fa fa-arrow-right group-hover:translate-x-1 transition"
+                ></i>
+              </button>
+
+              <div class="absolute right-5 bottom-5">
+                <i class="fa fa-headphones text-9xl text-green-700"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section></section>
       <section class="min-h-screen"></section>
-      <section></section>
-      <section></section>
-      <section></section>
-      <section></section>
     </main>
     <footer></footer>
   </body>
