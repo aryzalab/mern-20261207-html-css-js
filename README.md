@@ -121,3 +121,22 @@ p {
 - Responsive design ready
 - Works with dark mode
 - JIT (Just in time) compiler for faster builds
+
+# JavaScript
+
+- High-level programming language
+- Interpreted programming language
+- Built on C++
+- Dynamically typed programming language
+- ECMA Script: Standarization of JS
+- Used to build interactive web pages, API, backend, mobile apps, real time apps
+- Node.js, Electron.js, React native, React/Vue, Tensorflow.js
+
+==========================
+
+- Conditional statement
+- Loop
+- function
+- EcmaScript
+- Array methods
+- Misc
