@@ -134,9 +134,11 @@ p {
 
 ==========================
 
-- Conditional statement
-- Loop
-- function
 - EcmaScript
-- Array methods
-- Misc
+    - destructuring array/object
+    - template literals
+    - spread/rest operator
+    - Array methods
+    - String methods
+    - Object methods
+    - Arrow function
