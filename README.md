@@ -135,10 +135,7 @@ p {
 ==========================
 
 - EcmaScript
-    - destructuring array/object
-    - template literals
-    - spread/rest operator
-    - Array methods
-    - String methods
-    - Object methods
-    - Arrow function
+  - Reduce
+  - String methods
+  - Object methods
+  - Misc
