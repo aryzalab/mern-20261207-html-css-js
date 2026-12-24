@@ -132,10 +132,19 @@ p {
 - Used to build interactive web pages, API, backend, mobile apps, real time apps
 - Node.js, Electron.js, React native, React/Vue, Tensorflow.js
 
-==========================
+## JS Semantics
 
-- EcmaScript
-  - Reduce
-  - String methods
-  - Object methods
-  - Misc
+- JS files, variables, functions should be in camelCase
+  - helloWorld ✅ camelCase
+  - hello_world ❌ snake_case
+  - hello-world ❌ kebab-case
+  - HelloWorld ❌ PascalCase, but class name should be this Pascal case
+  - hello world: sentence case
+- Variable name, file name: Noun (user, updatedProduct)
+- Function, method: Verb (createUser, updateProduct)
+- Use singular/plural names based on data. (findUsers, findUserById, users)
+
+====================================
+
+Node.js - modules, callback & promises, async/await
+React.js - DOM manipulation

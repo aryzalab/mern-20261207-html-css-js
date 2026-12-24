@@ -85,7 +85,7 @@ const foundItem = posts.find((item) => item.id == 4);
 
 console.log(foundItem);
 
-posts.sort((a, b) => a.title.localeCompare(b.title));
+posts.sort((current, prev) => current.title.localeCompare(prev.title));
 
 console.log(posts);
 
@@ -114,3 +114,76 @@ const nestedList = [
 ];
 
 console.log(nestedList.flat(Infinity));
+
+// Reduce
+
+// find the total sum  of numbers of the list
+
+const numList = [12, 2, 21, 23, 35, 13, 4, 384, 315, 115, 65, 11, 145];
+
+let totalSum = 0;
+
+for (let i = 0; i < numList.length; i++) {
+  totalSum = totalSum + numList[i];
+}
+
+console.log("totalSum", totalSum);
+
+const reducedList = numList.reduce((total, item) => {
+  total = total + item;
+
+  return total;
+}, 0);
+
+console.log("reducedList", reducedList);
+
+const addressList = [
+  "Dharan",
+  "KTM",
+  "Pokhara",
+  "KTM",
+  "Itahari",
+  "Biratnagar",
+  "Lalitpur",
+  "Dharan",
+  "KTM",
+  "Itahari",
+  "Lalitpur",
+  "Dharan",
+  "Pokhara",
+  "KTM",
+  "KTM",
+  "Itahari",
+  "Pokhara",
+  "KTM",
+  "Biratnagar",
+  "Lalitpur",
+  "Biratnagar",
+  "Lalitpur",
+  "Dharan",
+  "Itahari",
+  "Biratnagar",
+  "Lalitpur",
+  "Biratnagar",
+  "KTM",
+  "Itahari",
+  "Lalitpur",
+  "Dharan",
+  "KTM",
+  "Itahari",
+  "Biratnagar",
+];
+
+/**
+ * {
+ *  cityName:  123 // count
+ * }
+ */
+
+const addressCount = addressList.reduce((acc, city) => {
+  acc[city] = (acc[city] ? acc[city] : 0) + 1;
+
+  return acc;
+}, {});
+
+console.log("address count", addressCount);
